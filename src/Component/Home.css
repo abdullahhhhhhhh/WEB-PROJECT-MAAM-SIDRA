@@ -1104,7 +1104,8 @@ body {
   outline: none;
 }
 
-.newsletter-form input[type="submit"] {
+.newsletter-form input[type="submit"],
+.newsletter-form button[type="submit"] {
   padding: 12px 20px; /* Match the button padding */
   border: none;
   border-radius: 5px;
@@ -1118,12 +1119,14 @@ body {
   max-width: 500px; /* Set a maximum width */
 }
 
-.newsletter-form input[type="submit"]:hover {
+.newsletter-form input[type="submit"]:hover,
+.newsletter-form button[type="submit"]:hover {
   background-color: #0056b3; /* Darker background on hover */
   transform: scale(1.05); /* Slightly enlarge button on hover */
 }
 
-.newsletter-form input[type="submit"]:active {
+.newsletter-form input[type="submit"]:active,
+.newsletter-form button[type="submit"]:active {
   background-color: #004494; /* Even darker background on click */
   transform: scale(0.98); /* Slightly shrink button on click */
 }
@@ -1132,4 +1135,90 @@ body {
   margin-top: 20px;
   font-size: 16px;
   cursor: pointer;
+}
+/* Search Results Styling */
+.search-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.search-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.search-card-img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.search-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #333;
+  min-height: 50px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.search-card-text {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 60px;
+}
+
+.sort-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-select {
+  border: 1px solid #007bff;
+  border-radius: 5px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.form-select:focus {
+  border-color: #0056b3;
+  box-shadow: 0 0 5px rgba(0, 86, 179, 0.5);
+}
+
+@media (max-width: 768px) {
+  .search-card-title {
+    font-size: 15px;
+    min-height: 45px;
+  }
+
+  .sort-container {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .form-select {
+    width: 100%;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
 }

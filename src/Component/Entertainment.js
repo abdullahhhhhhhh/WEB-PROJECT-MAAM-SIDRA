@@ -101,7 +101,7 @@ export default function Entertainment() {
         <h6>
           Published By: <br /> <span>{item.authorId} - {new Date(item.publishedDate).toLocaleDateString()}</span>
         </h6>
-        <a className='Entertainment-News-link' href={item.link} target="_blank">Read More</a>
+        <a className='Entertainment-News-link' href={item.link} target="_blank" rel="noreferrer">Read More</a>
         </div>
     ))}
 

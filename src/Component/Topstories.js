@@ -38,7 +38,7 @@ export default function Topstories() {
          <img src={item.image} alt="" />
          <h5>{item.title}</h5>
          <p>{item.description}</p>
-         <a className='read-More' href={item.link} target='_blank'>Read More</a>
+         <a className='read-More' href={item.link} target='_blank' rel='noreferrer'>Read More</a>
          
          
          </div>
